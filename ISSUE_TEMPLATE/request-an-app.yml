@@ -1,0 +1,37 @@
+name: Request an app
+description: A device whose app no longer works, or a feature the original app never had.
+title: "[Request] "
+labels: ["app request"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      description: Brand and model.
+      placeholder: e.g. LED hat with 32x16 matrix
+    validations:
+      required: true
+  - type: input
+    id: original-app
+    attributes:
+      label: Original app
+      description: Name, and the Play Store link if you have it.
+    validations:
+      required: true
+  - type: textarea
+    id: broken
+    attributes:
+      label: What's broken
+      description: It won't install, it crashes, it can't connect, it was removed from the store...
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: e.g. Pixel 9, Android 15
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: A feature the original app never had, or anything that helps.
